@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning: TypeScript, Next.js, Express.js
 
-- 💬 Ask me about: C#/c/python/c++/java/php/React
+- 💬 Ask me about: C#/C/python/C++/java/php/React
 
 - 📫 How to reach me: pawaramadushanka5113@gmail.com
 
