@@ -31,7 +31,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pawaraathapaththu&show_icons=true&locale=en&layout=compact" alt="pawaraathapaththu" /></p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Made+with+💙+by+Ruvindu+Sharadha+Ranasingha;Last+Updated%3A+January+2026;Keep+Learning+%7C+Keep+Growing+%7C+Keep+Coding" alt="Footer Animation" />
-</div>
 
